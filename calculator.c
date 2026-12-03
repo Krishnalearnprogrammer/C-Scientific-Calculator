@@ -43,13 +43,23 @@ int main(){
         break;
     }
     case 4:{
-        div=no1/no2;
-        printf("%f\n",div);
+        if(no2==0){
+            printf("ERROR! Cannot divide by zero.\n");
+        }
+        else{
+        div=(float)no1/no2;
+        printf("%.2f\n",div);
+        }
         break;
     }
     case 5:{
+        if(no2==0){
+            printf("ERROR! Cannot divided by zero.\n");
+        }
+        else{
         rem=no1%no2;
         printf("%d\n",rem);
+        }
         break;
     }
     case 6:{
